@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | GTA 6</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="topo">
+    <a class="marca" href="dashboard.html">
+        <img src="../assets/GTA6.png" alt="Logo GTA 6">
+        <span>GTA 6 - pré venda</span>
+    </a>
+
+    <div class="usuario">
+        <a href="#carrinho">Carrinho</a>
+        <a href="../index.html">Sair</a>
+    </div>
+</header>
+
+<div class="layout">
+    <aside class="menu-lateral">
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="clientes.html">Clientes</a>
+            <a class="ativo" href="produtos.html">Produtos</a>
+            <a href="estoque.html">Personagens</a>
+            <a href="financeiro.html">Financeiro</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </aside>
+
+    <main class="conteudo">
+        <div class="titulo-pagina">
+            <div>
+                <h1>Produtos</h1>
+                <p>Escolha sua edição de GTA 6 e prepare sua compra.</p>
+            </div>
+
+            <a class="botao botao-principal link-botao" href="#carrinho">
+                Ver carrinho
+            </a>
+        </div>
+
+        <section class="grade-produtos" aria-label="Lista de produtos">
+
+            <article class="card produto-card">
+                <img
+                    src="../assets/ee6bddc9d53e42538e974b46afdb57ae-ljrnovkdyx.webp"
+                    alt="Edição padrão de GTA 6">
+
+                <div class="produto-conteudo">
+                    <span class="produto-categoria">Edição padrão</span>
+                    <h2>GTA 6 - Standard</h2>
+
+                    <p>
+                        Jogo completo com história principal protagonizada
+                        por Jason e Lucia, mundo aberto de Vice City e
+                        exploração pelo estado de Leonida.
+                    </p>
+
+                    <strong class="produto-preco">R$ 449,90</strong>
+
+                    <form class="produto-acoes" action="#carrinho">
+                        <label for="quantidade-1">Quantidade</label>
+                        <input id="quantidade-1" name="quantidade"
+                            type="number" min="1" value="1">
+
+                        <button class="botao botao-principal" type="submit">
+                            Adicionar ao carrinho
+                        </button>
+                    </form>
+                </div>
+            </article>
+
+            <article class="card produto-card">
+                <img
+                    src="../assets/ee6bddc9d53e42538e974b46afdb57ae-ljrnovkdyx.webp"
+                    alt="Edição especial de GTA 6">
+
+                <div class="produto-conteudo">
+                    <span class="produto-categoria">Edição especial</span>
+                    <h2>GTA 6 - Deluxe</h2>
+
+                    <p>
+                        Inclui o jogo completo e conteúdos digitais extras,
+                        como veículos, armas, roupas e itens exclusivos.
+                    </p>
+
+                    <strong class="produto-preco">R$ 549,90</strong>
+
+                    <form class="produto-acoes" action="#carrinho">
+                        <label for="quantidade-2">Quantidade</label>
+                        <input id="quantidade-2" name="quantidade"
+                            type="number" min="1" value="1">
+
+                        <button class="botao botao-principal" type="submit">
+                            Adicionar ao carrinho
+                        </button>
+                    </form>
+                </div>
+            </article>
+
+        </section>
+
+        <section id="carrinho" class="card carrinho-resumo">
+            <div>
+                <h2>Resumo do carrinho</h2>
+                <p>
+                    Seu carrinho está vazio. Selecione sua edição de GTA 6
+                    e prepare-se para explorar Vice City!
+                </p>
+            </div>
+
+            <div class="carrinho-total">
+                <span>Total de exemplo</span>
+                <strong>R$ 0,00</strong>
+
+                <button class="botao botao-principal" type="button">
+                    Finalizar compra
+                </button>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>
+
